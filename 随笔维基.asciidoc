@@ -5,13 +5,14 @@
 是，只要你同意用CC0 License分享你写的文章。
 
 ## 如果有其他问题没在本wiki上面出现怎么办？
-我会表明我的观点并在wiki上注明
+我会表明我的观点并在wiki上注明。
 
 ## 问题处理规则：
 
-* 完善文字类问题footnote:[例如写错字啊、举错例子啊什么的。]请发到Pull Request。
+* 完善文字类问题footnote:[例如写错字啊、举错例子啊什么的。]请发到
+https://github.com/DashChord/my-essay/pulls[Pull Requests]。
 
-* 文章解释类问题footnote:[例如：这篇文章想表达的可能是什么？]请发到Issue。
+* 文章解释类问题footnote:[例如：这篇文章想表达的可能是什么？]请发到
+https://github.com/DashChord/my-essay/issues[Issues]。
 
-* 如果您觉得我的观点有问题footnote:[例子：你这篇明明就（任意理由）]请在您的Github账号上再写一篇来反驳。
-
+* 如果您觉得我的观点有问题footnote:[例子：你这篇明明就（任意理由），所以（逻辑推出的结果）]请在您的Github账号相应的仓库内再写一篇来反驳。
